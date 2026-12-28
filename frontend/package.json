@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "axios": "^1.22.0",
-    "framer-motion": "^15.0.1",
+    "framer-motion": "^15.0.3",
     "lucide-react": "^1.88.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.1",
